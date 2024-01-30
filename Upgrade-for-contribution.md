@@ -25,6 +25,7 @@ You could use any mysql IDE (sqlyog, heydi, workbench, dbeaver, etc) or just thi
 
 ```
 docker exec -it wordpress-db-tmp   mysqldump -u root -pchangeme wordpress > ./database/database.sql
+sed -i '1d' database/database.sql
 ```
 
 Update the line #3 of this readme with the wordpress version and requirements. You coul get the information from here https://wordpress.org/download/
