@@ -3,7 +3,7 @@
 https://aws.amazon.com/es/blogs/compute/deploying-a-highly-available-wordpress-site-on-amazon-lightsail-part-2-using-amazon-s3-with-wordpress-to-securely-deliver-media-files/
 
 ## IAM Policy
-
+```
 {
     "Version": "2012-10-17",
     "Statement": [
@@ -28,10 +28,10 @@ https://aws.amazon.com/es/blogs/compute/deploying-a-highly-available-wordpress-s
         }
     ]
 }
-
+```
 
 ## Bucket Policy
-
+```
 {
     "Version": "2012-10-17",
     "Statement": [
@@ -43,11 +43,11 @@ https://aws.amazon.com/es/blogs/compute/deploying-a-highly-available-wordpress-s
                 "s3:GetObject",
                 "s3:GetObjectVersion"
             ],
-            "Resource": "arn:aws:s3:::p-demo/*"
+            "Resource": "arn:aws:s3:::wp-demo/*"
         }
     ]
 }
-
+```
 
 ## Bucket Settings - Access
 
